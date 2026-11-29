@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.20)
+project(PrimeResearch LANGUAGES CXX)
+find_package(Threads REQUIRED)
+add_executable(PrimeResearch main.cpp)
+target_compile_features(PrimeResearch PRIVATE cxx_std_20)
+target_link_libraries(PrimeResearch PRIVATE Threads::Threads)
